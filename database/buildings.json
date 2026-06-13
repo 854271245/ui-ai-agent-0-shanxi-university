@@ -1,0 +1,514 @@
+[
+  {
+    "id": "b-qz",
+    "name": "求真楼",
+    "type": "academic",
+    "lat": 37.79212,
+    "lng": 112.64784,
+    "description": "东山校区公开展示建筑之一，适合作为教学、办公与校园导航核心锚点。"
+  },
+  {
+    "id": "b-bw",
+    "name": "博闻楼",
+    "type": "academic",
+    "lat": 37.79164,
+    "lng": 112.64918,
+    "description": "东山校区公开展示建筑之一，演示系统中用于课程、讲座与教室查询。"
+  },
+  {
+    "id": "b-cl",
+    "name": "崇理楼",
+    "type": "academic",
+    "lat": 37.79098,
+    "lng": 112.65022,
+    "description": "东山校区公开展示建筑之一，演示系统中用于理工类教学与自习空间。"
+  },
+  {
+    "id": "b-dx",
+    "name": "笃行楼",
+    "type": "academic",
+    "lat": 37.79032,
+    "lng": 112.64892,
+    "description": "东山校区公开展示建筑之一，演示系统中用于实验、课程与路线规划。"
+  },
+  {
+    "id": "b-jb-gym",
+    "name": "积步体育馆",
+    "type": "sport",
+    "lat": 37.78982,
+    "lng": 112.64692,
+    "description": "东山校区公开展示体育场馆，用于体育课程、活动预约与运动路线导航。"
+  },
+  {
+    "id": "b-qz-square",
+    "name": "求真广场",
+    "type": "plaza",
+    "lat": 37.79142,
+    "lng": 112.64708,
+    "description": "东山校区公开展示公共空间，适合作为集合点、活动点与导航中转点。"
+  },
+  {
+    "id": "b-xy-dorm",
+    "name": "曦园宿舍区",
+    "type": "dorm",
+    "lat": 37.78872,
+    "lng": 112.64958,
+    "description": "东山校区宿舍生活区演示锚点，用于新生入住、生活服务和宿舍定位。"
+  },
+  {
+    "id": "poi-east-gate",
+    "name": "东山校区东门",
+    "type": "gate",
+    "lat": 37.79186,
+    "lng": 112.65192,
+    "description": "演示入口点，适合打车、步行导航和访客到达。"
+  },
+  {
+    "id": "poi-south-gate",
+    "name": "东山校区南门",
+    "type": "gate",
+    "lat": 37.78774,
+    "lng": 112.64856,
+    "description": "演示入口点，连接南中环东街方向的出入校路线。"
+  },
+  {
+    "id": "poi-north-gate",
+    "name": "东山校区北门",
+    "type": "gate",
+    "lat": 37.79318,
+    "lng": 112.64842,
+    "description": "演示入口点，适合校内通勤和访客路线规划。"
+  },
+  {
+    "id": "poi-library",
+    "name": "东山学习中心",
+    "type": "library",
+    "lat": 37.79244,
+    "lng": 112.64984,
+    "description": "模拟学习服务点，用于图书、自习、研讨空间和考研规划场景。"
+  },
+  {
+    "id": "poi-service-hall",
+    "name": "学生事务服务中心",
+    "type": "service",
+    "lat": 37.79108,
+    "lng": 112.64632,
+    "description": "模拟综合服务点，用于校园卡、证明办理和新生报到流程。"
+  },
+  {
+    "id": "poi-card-center",
+    "name": "校园卡服务点",
+    "type": "service",
+    "lat": 37.79084,
+    "lng": 112.64674,
+    "description": "模拟校园卡办理、挂失、补办与充值服务点。"
+  },
+  {
+    "id": "poi-network-center",
+    "name": "校园网络服务点",
+    "type": "service",
+    "lat": 37.79066,
+    "lng": 112.64608,
+    "description": "模拟校园网账号、宽带、故障报修与新生网络办理点。"
+  },
+  {
+    "id": "poi-canteen-main",
+    "name": "东山学生餐厅",
+    "type": "dining",
+    "lat": 37.78922,
+    "lng": 112.64816,
+    "description": "模拟食堂主入口，用于推荐菜、性价比排行、减脂餐与夜宵推荐。"
+  },
+  {
+    "id": "poi-canteen-halal",
+    "name": "清真风味窗口区",
+    "type": "dining",
+    "lat": 37.78908,
+    "lng": 112.64844,
+    "description": "模拟食堂窗口区，用于饮食偏好过滤和错峰就餐推荐。"
+  },
+  {
+    "id": "poi-canteen-night",
+    "name": "夜宵补给点",
+    "type": "dining",
+    "lat": 37.78898,
+    "lng": 112.64872,
+    "description": "模拟夜宵窗口，支持晚间营业提示和夜宵推荐。"
+  },
+  {
+    "id": "poi-express-cainiao",
+    "name": "菜鸟驿站东山点",
+    "type": "express",
+    "lat": 37.78854,
+    "lng": 112.65024,
+    "description": "模拟快递服务点，支持取件提醒、营业时间与位置导航。"
+  },
+  {
+    "id": "poi-express-jd",
+    "name": "京东快递东山点",
+    "type": "express",
+    "lat": 37.78826,
+    "lng": 112.65048,
+    "description": "模拟快递服务点，支持京东取件和代取跑腿任务。"
+  },
+  {
+    "id": "poi-express-sf",
+    "name": "顺丰校园服务点",
+    "type": "express",
+    "lat": 37.78814,
+    "lng": 112.65076,
+    "description": "模拟快递服务点，支持顺丰取寄件提醒。"
+  },
+  {
+    "id": "poi-dorm-xy1",
+    "name": "曦园1号公寓",
+    "type": "dorm",
+    "lat": 37.78896,
+    "lng": 112.64924,
+    "description": "模拟宿舍楼点位，用于新生入住、维修报修和宿舍定位。"
+  },
+  {
+    "id": "poi-dorm-xy2",
+    "name": "曦园2号公寓",
+    "type": "dorm",
+    "lat": 37.78862,
+    "lng": 112.64918,
+    "description": "模拟宿舍楼点位，用于宿舍生活服务和夜间路线推荐。"
+  },
+  {
+    "id": "poi-dorm-xy3",
+    "name": "曦园3号公寓",
+    "type": "dorm",
+    "lat": 37.78828,
+    "lng": 112.64912,
+    "description": "模拟宿舍楼点位，用于楼栋导航和寝室报到指引。"
+  },
+  {
+    "id": "poi-dorm-xy4",
+    "name": "曦园4号公寓",
+    "type": "dorm",
+    "lat": 37.78794,
+    "lng": 112.64906,
+    "description": "模拟宿舍楼点位，用于宿舍定位、快递到达和返寝路线。"
+  },
+  {
+    "id": "poi-dorm-xy5",
+    "name": "曦园5号公寓",
+    "type": "dorm",
+    "lat": 37.78762,
+    "lng": 112.649,
+    "description": "模拟宿舍楼点位，用于女生宿舍、生活缴费和洗浴提醒场景。"
+  },
+  {
+    "id": "poi-boiling-room",
+    "name": "曦园生活热水点",
+    "type": "service",
+    "lat": 37.78842,
+    "lng": 112.64872,
+    "description": "模拟生活服务点，用于宿舍热水、洗衣和高峰提醒。"
+  },
+  {
+    "id": "poi-laundry",
+    "name": "曦园洗衣房",
+    "type": "service",
+    "lat": 37.78818,
+    "lng": 112.64858,
+    "description": "模拟洗衣服务点，用于排队热度和故障报修。"
+  },
+  {
+    "id": "poi-clinic",
+    "name": "东山校区医务点",
+    "type": "service",
+    "lat": 37.78966,
+    "lng": 112.64742,
+    "description": "模拟医疗服务点，用于新生体检、常见病咨询与紧急导航。"
+  },
+  {
+    "id": "poi-police",
+    "name": "校园安全服务站",
+    "type": "service",
+    "lat": 37.79008,
+    "lng": 112.64654,
+    "description": "模拟安全服务点，用于失物招领、夜间护送与应急联系。"
+  },
+  {
+    "id": "poi-bike-share",
+    "name": "共享单车停放区",
+    "type": "transport",
+    "lat": 37.79018,
+    "lng": 112.6511,
+    "description": "模拟交通点，用于步行与骑行换乘规划。"
+  },
+  {
+    "id": "poi-bus-stop",
+    "name": "南中环东街公交点",
+    "type": "transport",
+    "lat": 37.78738,
+    "lng": 112.64862,
+    "description": "模拟公交接驳点，用于新生到校和周末出行。"
+  },
+  {
+    "id": "poi-parking-east",
+    "name": "东门访客停车区",
+    "type": "transport",
+    "lat": 37.79148,
+    "lng": 112.65154,
+    "description": "模拟停车点，用于访客与工作人员通勤。"
+  },
+  {
+    "id": "poi-sports-field",
+    "name": "东山运动场",
+    "type": "sport",
+    "lat": 37.78934,
+    "lng": 112.6464,
+    "description": "模拟运动场，用于跑步路线、体测预约与运动热度分析。"
+  },
+  {
+    "id": "poi-basketball",
+    "name": "篮球活动区",
+    "type": "sport",
+    "lat": 37.78902,
+    "lng": 112.646,
+    "description": "模拟运动点，用于球场占用和活动推荐。"
+  },
+  {
+    "id": "poi-tennis",
+    "name": "网球活动区",
+    "type": "sport",
+    "lat": 37.79002,
+    "lng": 112.64586,
+    "description": "模拟运动点，用于场地查询和运动社群推荐。"
+  },
+  {
+    "id": "poi-qz-101",
+    "name": "求真楼101教室",
+    "type": "classroom",
+    "lat": 37.792,
+    "lng": 112.64766,
+    "description": "模拟教室点位，用于空教室查询和课程导航。"
+  },
+  {
+    "id": "poi-qz-203",
+    "name": "求真楼203教室",
+    "type": "classroom",
+    "lat": 37.79204,
+    "lng": 112.64798,
+    "description": "模拟教室点位，用于自习室收藏和容量筛选。"
+  },
+  {
+    "id": "poi-qz-305",
+    "name": "求真楼305研讨室",
+    "type": "classroom",
+    "lat": 37.79218,
+    "lng": 112.6482,
+    "description": "模拟研讨室点位，用于小组讨论和研究生学习场景。"
+  },
+  {
+    "id": "poi-bw-104",
+    "name": "博闻楼104教室",
+    "type": "classroom",
+    "lat": 37.79148,
+    "lng": 112.64902,
+    "description": "模拟教室点位，用于课程地点和空教室检索。"
+  },
+  {
+    "id": "poi-bw-206",
+    "name": "博闻楼206教室",
+    "type": "classroom",
+    "lat": 37.79168,
+    "lng": 112.64938,
+    "description": "模拟教室点位，用于中型自习空间推荐。"
+  },
+  {
+    "id": "poi-bw-312",
+    "name": "博闻楼312智慧教室",
+    "type": "classroom",
+    "lat": 37.79184,
+    "lng": 112.64958,
+    "description": "模拟智慧教室点位，用于多媒体设备筛选。"
+  },
+  {
+    "id": "poi-cl-101",
+    "name": "崇理楼101教室",
+    "type": "classroom",
+    "lat": 37.79084,
+    "lng": 112.65004,
+    "description": "模拟教室点位，用于理工类课程导航。"
+  },
+  {
+    "id": "poi-cl-208",
+    "name": "崇理楼208实验教室",
+    "type": "classroom",
+    "lat": 37.79108,
+    "lng": 112.65042,
+    "description": "模拟实验教室点位，用于预约和设备状态展示。"
+  },
+  {
+    "id": "poi-cl-409",
+    "name": "崇理楼409自习室",
+    "type": "classroom",
+    "lat": 37.79122,
+    "lng": 112.65064,
+    "description": "模拟自习室点位，用于考研复习和晚间自习推荐。"
+  },
+  {
+    "id": "poi-dx-102",
+    "name": "笃行楼102教室",
+    "type": "classroom",
+    "lat": 37.79016,
+    "lng": 112.6487,
+    "description": "模拟教室点位，用于课程规划和教室定位。"
+  },
+  {
+    "id": "poi-dx-215",
+    "name": "笃行楼215研习室",
+    "type": "classroom",
+    "lat": 37.79036,
+    "lng": 112.64908,
+    "description": "模拟研习室点位，用于学习小组和管理科学研究生场景。"
+  },
+  {
+    "id": "poi-dx-320",
+    "name": "笃行楼320实验室",
+    "type": "classroom",
+    "lat": 37.79048,
+    "lng": 112.64928,
+    "description": "模拟实验室点位，用于项目实践和实验课程导航。"
+  },
+  {
+    "id": "poi-study-a",
+    "name": "考研自习A区",
+    "type": "study",
+    "lat": 37.79228,
+    "lng": 112.64948,
+    "description": "模拟自习区，用于考研座位、安静度和热度分析。"
+  },
+  {
+    "id": "poi-study-b",
+    "name": "考研自习B区",
+    "type": "study",
+    "lat": 37.79258,
+    "lng": 112.65012,
+    "description": "模拟自习区，用于早晚高峰和收藏推荐。"
+  },
+  {
+    "id": "poi-innovation",
+    "name": "创新实践空间",
+    "type": "service",
+    "lat": 37.79186,
+    "lng": 112.65074,
+    "description": "模拟双创空间，用于项目路演、竞赛组队和实践活动。"
+  },
+  {
+    "id": "poi-auditorium",
+    "name": "东山报告厅",
+    "type": "venue",
+    "lat": 37.79118,
+    "lng": 112.64692,
+    "description": "模拟活动场馆，用于讲座、迎新大会和就业宣讲。"
+  },
+  {
+    "id": "poi-recruit",
+    "name": "校园招聘服务点",
+    "type": "service",
+    "lat": 37.79134,
+    "lng": 112.64658,
+    "description": "模拟就业服务点，用于招聘会、实习信息和商业化招聘模块。"
+  },
+  {
+    "id": "poi-print",
+    "name": "打印复印服务点",
+    "type": "service",
+    "lat": 37.78958,
+    "lng": 112.64886,
+    "description": "模拟生活服务点，用于打印、证件照和团购优惠。"
+  },
+  {
+    "id": "poi-supermarket",
+    "name": "东山校园超市",
+    "type": "service",
+    "lat": 37.78936,
+    "lng": 112.64856,
+    "description": "模拟超市点位，用于生活用品、团购和跑腿代买。"
+  },
+  {
+    "id": "poi-coffee",
+    "name": "学习咖啡角",
+    "type": "dining",
+    "lat": 37.79196,
+    "lng": 112.64974,
+    "description": "模拟轻食点位，用于学习补给和下午茶推荐。"
+  },
+  {
+    "id": "poi-lake",
+    "name": "东山景观绿地",
+    "type": "landscape",
+    "lat": 37.79058,
+    "lng": 112.6473,
+    "description": "模拟景观公共空间，用于散步路线、迎新打卡和校园生活内容。"
+  },
+  {
+    "id": "poi-qz-path",
+    "name": "求真连廊",
+    "type": "route",
+    "lat": 37.79186,
+    "lng": 112.64848,
+    "description": "模拟步行连廊，用于雨雪天气路线推荐。"
+  },
+  {
+    "id": "poi-bw-path",
+    "name": "博闻教学连廊",
+    "type": "route",
+    "lat": 37.79132,
+    "lng": 112.64966,
+    "description": "模拟步行连廊，用于课间换楼路线。"
+  },
+  {
+    "id": "poi-dorm-path",
+    "name": "曦园生活步道",
+    "type": "route",
+    "lat": 37.78856,
+    "lng": 112.6489,
+    "description": "模拟生活区步道，用于宿舍到食堂、快递站路线。"
+  },
+  {
+    "id": "poi-night-light",
+    "name": "夜间照明安全点",
+    "type": "safety",
+    "lat": 37.78988,
+    "lng": 112.64982,
+    "description": "模拟安全点，用于夜间返寝与校园安全提醒。"
+  },
+  {
+    "id": "poi-lost-found",
+    "name": "失物招领点",
+    "type": "service",
+    "lat": 37.79024,
+    "lng": 112.64632,
+    "description": "模拟服务点，用于物品登记、校园公告和消息提醒。"
+  },
+  {
+    "id": "poi-volunteer",
+    "name": "迎新志愿服务台",
+    "type": "service",
+    "lat": 37.78792,
+    "lng": 112.6483,
+    "description": "模拟迎新点位，用于报到流程、路线引导和咨询答疑。"
+  },
+  {
+    "id": "poi-shuttle",
+    "name": "校内摆渡车站",
+    "type": "transport",
+    "lat": 37.79062,
+    "lng": 112.65134,
+    "description": "模拟交通点，用于东山校区通勤、工作人员巡检和活动接驳。"
+  },
+  {
+    "id": "poi-energy",
+    "name": "绿色能源展示点",
+    "type": "service",
+    "lat": 37.79074,
+    "lng": 112.64574,
+    "description": "模拟校园设施点，用于智慧校园能源与管理分析展示。"
+  }
+]

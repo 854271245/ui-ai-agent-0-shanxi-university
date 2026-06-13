@@ -1,0 +1,60 @@
+CREATE TABLE IF NOT EXISTS buildings (
+  id VARCHAR PRIMARY KEY,
+  name VARCHAR NOT NULL,
+  type VARCHAR NOT NULL,
+  lat FLOAT NOT NULL,
+  lng FLOAT NOT NULL,
+  description TEXT NOT NULL,
+  source VARCHAR NOT NULL DEFAULT 'demo'
+);
+
+CREATE TABLE IF NOT EXISTS canteens (
+  id SERIAL PRIMARY KEY,
+  canteen VARCHAR NOT NULL,
+  floor INTEGER NOT NULL,
+  window VARCHAR NOT NULL,
+  dish VARCHAR NOT NULL,
+  price FLOAT NOT NULL,
+  rating FLOAT NOT NULL,
+  tags JSONB NOT NULL DEFAULT '[]'
+);
+
+CREATE TABLE IF NOT EXISTS classrooms (
+  id SERIAL PRIMARY KEY,
+  building VARCHAR NOT NULL,
+  room VARCHAR NOT NULL,
+  capacity INTEGER NOT NULL,
+  status VARCHAR NOT NULL,
+  features JSONB NOT NULL DEFAULT '[]',
+  favorite_count INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS express_stations (
+  id SERIAL PRIMARY KEY,
+  provider VARCHAR NOT NULL,
+  name VARCHAR NOT NULL,
+  location VARCHAR NOT NULL,
+  opening_hours VARCHAR NOT NULL,
+  reminder_minutes INTEGER NOT NULL DEFAULT 30
+);
+
+CREATE TABLE IF NOT EXISTS marketplace_items (
+  id SERIAL PRIMARY KEY,
+  title VARCHAR NOT NULL,
+  category VARCHAR NOT NULL,
+  price FLOAT NOT NULL,
+  seller VARCHAR NOT NULL,
+  description TEXT NOT NULL,
+  favorite_count INTEGER NOT NULL DEFAULT 0,
+  status VARCHAR NOT NULL DEFAULT 'available'
+);
+
+CREATE TABLE IF NOT EXISTS errands (
+  id SERIAL PRIMARY KEY,
+  title VARCHAR NOT NULL,
+  type VARCHAR NOT NULL,
+  reward FLOAT NOT NULL,
+  pickup VARCHAR NOT NULL,
+  dropoff VARCHAR NOT NULL,
+  status VARCHAR NOT NULL DEFAULT 'open'
+);

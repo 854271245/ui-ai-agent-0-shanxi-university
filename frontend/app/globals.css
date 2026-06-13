@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 44 35% 97%;
+  --foreground: 214 33% 18%;
+  --card: 0 0% 100%;
+  --card-foreground: 214 33% 18%;
+  --primary: 174 72% 28%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 205 50% 92%;
+  --secondary-foreground: 212 45% 24%;
+  --muted: 42 22% 91%;
+  --muted-foreground: 214 14% 43%;
+  --accent: 32 84% 56%;
+  --accent-foreground: 28 68% 18%;
+  --border: 212 18% 84%;
+  --input: 212 18% 84%;
+  --ring: 174 72% 28%;
+  --radius: 8px;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  color: hsl(var(--foreground));
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(248, 246, 239, 0.98)), hsl(var(--background));
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.map-grid {
+  background-image:
+    linear-gradient(rgba(18, 102, 97, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18, 102, 97, 0.08) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
